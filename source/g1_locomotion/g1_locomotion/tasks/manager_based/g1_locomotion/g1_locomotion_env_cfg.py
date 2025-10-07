@@ -74,7 +74,7 @@ ISAAC_TERRAIN_CFG = TerrainImporterCfg(
 @configclass
 class G1LocomotionSceneCfg(InteractiveSceneCfg):
     """Configuration for a g1 locomotion scene."""
-
+    
     terrain = TerrainImporterCfg(
         prim_path="/World/ground",
         terrain_type="generator",  # "plane", "generator"
